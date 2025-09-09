@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+      <link rel="stylesheet" href="css/auth.css">
+
+    <title>SignUp</title>
+  </head>
+  <body>
+    <div class="container" id="signup" >
+      <!-- Cross button added here -->
+    <button class="cross-button" id="closeButton">&times;</button>
+    
+      <h1 class="form-title">Register</h1>
+  <form id="signupForm" autocomplete="off">
+
+      <div class="input-group">
+        <i class="fas fa-user"></i>
+        <input type="text" id="fName" placeholder="Full Name" required autocomplete="name">
+        <label for="fName">Full Name</label>
+      </div>
+        
+    <div class="input-group">
+      <i class="fas fa-envelope"></i>
+      <input type="email" id="rEmail" placeholder="Email" required autocomplete="email">
+      <label for="rEmail">Email</label>
+    </div>
+    <div class="input-group">
+      <i class="fas fa-lock"></i>
+      <input type="password" id="rPassword" placeholder="Password" required autocomplete="new-password">
+      <label for="rPassword">Password</label>
+    </div>
+        <div class="input-group">
+          <i class="fas fa-user-tag"></i>
+          <label for="role">Select Role</label>
+          <select id="role" class="input" required>
+            <option value="">--Select--</option>
+            <option value="admin">Admin</option>
+            <option value="user">User</option>
+          </select>
+        </div>
+  <button type="submit" class="btn" id="signupBtn">Sign Up</button>
+      </form>
+      <div id="signupMessage" style="margin-top:1rem;color:#e74c3c;font-weight:600;"></div>
+      </form>
+      <p class="or">
+        -------- or --------
+      </p>
+      <div class="icons">
+        <i class="fab fa-google"></i>
+        <i class="fab fa-facebook"></i>
+      </div>
+      <div class="links">
+        <p>Already Have Account ?</p>
+        <!-- <button id="signInButton">Sign In</button> -->
+         <a href="login.html">Login</a>
+      </div>
+    </div>
+
+  <script type="module" src="js/auth.js"></script>
+     <script>
+      // Close button functionality
+    document.getElementById('closeButton').addEventListener('click', function() {
+      window.location.href = 'index.html';
+    });
+     </script>
+  </body>
+</html>
